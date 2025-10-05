@@ -1,0 +1,30 @@
+{
+    "name": "United Fest Game",
+    "description": "",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "main.blocks",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v2.0.57",
+        "tag": "v2.0.57",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/47c11829118fdfbdaeb496fd66401a18df7b226c",
+        "target": "2.0.59",
+        "pxt": "11.3.61",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
